@@ -1,0 +1,6 @@
+{
+  "name": "泳迹",
+  "description": "一款专为游泳爱好者打造的游泳打卡、泳姿记录与目标追踪应用",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

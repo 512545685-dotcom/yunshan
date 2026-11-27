@@ -1,0 +1,117 @@
+<resources>
+    <string name="app_name">泳迹</string>
+
+    <!-- Bottom Navigation / Rail -->
+    <string name="tab_check_in">打卡</string>
+    <string name="tab_calendar">日历</string>
+    <string name="tab_stats">统计</string>
+
+    <!-- Home / Hero -->
+    <string name="hero_subtitle_done">今日已完成畅游打卡</string>
+    <string name="hero_subtitle_ready">跃入碧波，记录今天的每一米</string>
+    <string name="action_check_in_now">立即打卡</string>
+    <string name="action_log_another">再记一笔</string>
+    <string name="streak_days_format">连续 %1$d 天</string>
+    <string name="streak_start_hint">开启连胜</string>
+    <string name="today_checked_badge">今日已打卡</string>
+
+    <!-- Monthly Goal Card -->
+    <string name="monthly_goal_title">本月游泳目标</string>
+    <string name="monthly_goal_edit">调整目标</string>
+    <string name="monthly_goal_completed_format">已完成 %1$s / %2$s</string>
+    <string name="monthly_goal_remaining_format">还差 %1$s 达成目标</string>
+    <string name="monthly_goal_achieved">本月目标已圆满达成</string>
+    <string name="monthly_sessions_format">本月已游 %1$d 次</string>
+
+    <!-- Week Strip -->
+    <string name="week_checkin_title">本周打卡足迹</string>
+    <string name="week_days_done_format">本周 %1$d/7 天</string>
+
+    <!-- Recent Records & Empty State -->
+    <string name="recent_records_title">最近游泳记录</string>
+    <string name="view_all_in_calendar">查看全部</string>
+    <string name="empty_swim_title">还没有游泳打卡记录</string>
+    <string name="empty_swim_subtitle">点击下方按钮记录你的第一次泳池打卡，追踪配速、泳姿与月度目标。</string>
+    <string name="empty_swim_cta">记录第一次游泳</string>
+
+    <!-- Calendar Screen -->
+    <string name="calendar_title">游泳日历</string>
+    <string name="calendar_prev_month">上个月</string>
+    <string name="calendar_next_month">下个月</string>
+    <string name="calendar_show_all_month">查看全月</string>
+    <string name="calendar_selected_day_format">%1$s 的打卡记录</string>
+    <string name="calendar_month_records_format">%1$s 全部记录（%2$d 次）</string>
+    <string name="calendar_empty_day">当天暂无游泳打卡记录</string>
+    <string name="calendar_empty_month">本月暂无符合条件的打卡记录</string>
+    <string name="filter_all_strokes">全部泳姿</string>
+
+    <!-- Stats Screen -->
+    <string name="stats_title">游泳统计</string>
+    <string name="kpi_total_distance">累计里程</string>
+    <string name="kpi_total_sessions">累计打卡</string>
+    <string name="kpi_total_duration">累计时长</string>
+    <string name="kpi_best_streak">最长连胜</string>
+    <string name="kpi_avg_pace">平均配速</string>
+    <string name="kpi_total_calories">累计消耗</string>
+    <string name="chart_weekly_title">近 7 天游泳距离</string>
+    <string name="chart_weekly_empty">开始打卡后，这里将展示你的每日游泳曲线</string>
+    <string name="stroke_breakdown_title">泳姿分布</string>
+    <string name="stroke_breakdown_empty">暂无泳姿统计数据</string>
+    <string name="milestones_title">游泳勋章</string>
+    <string name="milestones_progress_format">已解锁 %1$d / %2$d</string>
+    <string name="preferences_title">泳池与目标设置</string>
+    <string name="pref_monthly_goal_label">月度距离目标</string>
+    <string name="pref_default_pool_label">默认泳池长度</string>
+    <string name="local_storage_note">所有打卡记录安全保存在本机，离线亦可随时查看与记录。</string>
+
+    <!-- Editor Sheet -->
+    <string name="editor_new_title">记录游泳打卡</string>
+    <string name="editor_edit_title">编辑打卡记录</string>
+    <string name="editor_mode_quick">手动打卡</string>
+    <string name="editor_mode_timer">实时计时</string>
+    <string name="editor_date_label">打卡日期</string>
+    <string name="editor_stroke_label">主要泳姿</string>
+    <string name="editor_pool_label">泳池规格</string>
+    <string name="editor_distance_label">游泳距离（米）</string>
+    <string name="editor_laps_format">约 %1$d 趟</string>
+    <string name="editor_duration_label">游泳时长（分钟）</string>
+    <string name="editor_mood_label">今日状态</string>
+    <string name="editor_note_label">训练备注（选填）</string>
+    <string name="editor_note_placeholder">例如：水温舒适、练习换气节奏、游完很放松…</string>
+    <string name="editor_preview_pace">预计配速</string>
+    <string name="editor_preview_calories">预计消耗</string>
+    <string name="editor_save_checkin">完成打卡</string>
+    <string name="editor_save_changes">保存修改</string>
+    <string name="editor_delete_record">删除记录</string>
+    <string name="editor_validation_distance">请输入大于 0 的游泳距离</string>
+    <string name="editor_validation_duration">请输入大于 0 的游泳时长</string>
+    <string name="timer_start">开始计时</string>
+    <string name="timer_pause">暂停</string>
+    <string name="timer_reset">重置</string>
+    <string name="timer_apply">填入时长</string>
+    <string name="timer_hint">适合岸边或泳前开启计时，结束后一键填入时长</string>
+
+    <!-- Dialogs & Actions -->
+    <string name="goal_dialog_title">设置月度目标</string>
+    <string name="goal_dialog_custom_label">自定义目标（米）</string>
+    <string name="delete_dialog_title">删除打卡记录</string>
+    <string name="delete_dialog_message">确定要删除这条游泳打卡记录吗？删除后无法恢复。</string>
+    <string name="action_confirm">确定</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_delete">删除</string>
+    <string name="action_close">关闭</string>
+    <string name="action_edit">编辑</string>
+
+    <!-- Feedback Snackbars -->
+    <string name="snackbar_checkin_added">打卡成功！又游了 %1$d 米</string>
+    <string name="snackbar_checkin_updated">打卡记录已更新</string>
+    <string name="snackbar_checkin_deleted">记录已删除</string>
+    <string name="snackbar_goal_updated">月度目标已更新为 %1$s</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_pool_hero">阳光照耀的泳池水面背景图</string>
+    <string name="cd_empty_swim">泳镜与泳帽插画</string>
+    <string name="cd_decrease_laps">减少一趟</string>
+    <string name="cd_increase_laps">增加一趟</string>
+    <string name="cd_select_date">选择打卡日期</string>
+</resources>
